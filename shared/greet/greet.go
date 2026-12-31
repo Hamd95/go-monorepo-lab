@@ -1,3 +1,3 @@
 package greet
 
-func Hello() string { return "Hello from v0.2.0" }
+func Hello() string { return "Hello from v2.0.0" }
