@@ -1,4 +1,2 @@
-github.com/Hamd95/go-monorepo-lab/shared v0.1.0 h1:SHDEShL7Q07hek/eM+rYJpzlIjbe374R5hf6qGFptJ0=
-github.com/Hamd95/go-monorepo-lab/shared v0.1.0/go.mod h1:y/pr4hS+uMKww5Ix4eelfuD56dF4KfDCiUxbqQAIzWw=
-github.com/Hamd95/go-monorepo-lab/shared v0.2.0 h1:8VNU9j2n6keTlO/y/CV82IkajZ/hBwakWRJarjtTVIM=
-github.com/Hamd95/go-monorepo-lab/shared v0.2.0/go.mod h1:y/pr4hS+uMKww5Ix4eelfuD56dF4KfDCiUxbqQAIzWw=
+github.com/Hamd95/go-monorepo-lab/shared/v2 v2.0.0 h1:o/L3QBukMJlygOi2C1c4zNKJOrWw4OGwDFC2aEapJys=
+github.com/Hamd95/go-monorepo-lab/shared/v2 v2.0.0/go.mod h1:wk1TUbmk1cI28hfA/JbZ3ocZcEyHG4YV4omvKZJ8QJI=
